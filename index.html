@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nishanth H S — Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Nishanth H S, Python Full Stack Developer specializing in Django, MySQL, and modern web technologies." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════ NAVIGATION ═══════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">PORTFOLIO<span class="dot"></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <canvas id="particles"></canvas>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Nishanth <span class="accent">H S</span></h1>
+                <div class="hero-roles">
+                    <span class="role-text" id="roleText"></span><span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-bio">
+                    A passionate Full Stack Developer building scalable, secure, and elegant web applications
+                    with Python, Django &amp; modern web technologies.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="Nishanth_resume_7.pdf" target="_blank" rel="noopener" class="btn btn-resume">Check
+                        Resume</a>
+                    <a href="#contact" class="btn btn-contact">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/Nishanth03042002" target="_blank" rel="noopener" class="social-icon"
+                        aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nishanth-h-s-a57704277/" target="_blank" rel="noopener"
+                        class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:nishanthragod1@gmail.com" class="social-icon" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-avatar" aria-hidden="true">
+                <div class="avatar-ring"></div>
+                <div class="avatar-ring ring-2"></div>
+                <div class="avatar-circle">
+                    <img src="Profile_photo.jpg" alt="Nishanth H S" class="avatar-photo" />
+                </div>
+                <div class="avatar-badge badge-python">Python</div>
+                <div class="avatar-badge badge-django">Django</div>
+                <div class="avatar-badge badge-mysql">MySQL</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Who I am</span>
+                <h2 class="section-title">About <span class="accent">Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon">🚀</div>
+                    <h3>Full Stack Dev</h3>
+                    <p>I build end-to-end web applications — from responsive frontends to robust Django backends and
+                        optimized databases.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">🔐</div>
+                    <h3>API Architect</h3>
+                    <p>Experienced in designing RESTful APIs, implementing JWT-based authentication, and handling
+                        complex CRUD workflows.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">🤝</div>
+                    <h3>Team Player</h3>
+                    <p>Thrives in Agile teams, using Git for version control and deploying applications on cloud
+                        platforms like Railway.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">🧠</div>
+                    <h3>Problem Solver</h3>
+                    <p>Passionate about algorithm optimization, DSA, and turning complex problems into elegant,
+                        efficient solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS ═══════════════ -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I know</span>
+                <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category glass-card">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon">💻</span>
+                        <h3>Languages &amp; Frameworks</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-primary">Python</span>
+                        <span class="skill-tag tag-primary">Django</span>
+                        <span class="skill-tag tag-secondary">JavaScript</span>
+                        <span class="skill-tag tag-secondary">HTML5</span>
+                        <span class="skill-tag tag-secondary">CSS3</span>
+                        <span class="skill-tag tag-secondary">Bootstrap</span>
+                        <span class="skill-tag tag-secondary">C</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon">🗄️</span>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-primary">MySQL</span>
+                        <span class="skill-tag tag-primary">SQL</span>
+                        <span class="skill-tag tag-accent">Firebase</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon">🛠️</span>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-secondary">Git</span>
+                        <span class="skill-tag tag-secondary">GitHub</span>
+                        <span class="skill-tag tag-secondary">VS Code</span>
+                        <span class="skill-tag tag-secondary">PyCharm</span>
+                        <span class="skill-tag tag-secondary">Visual Studio</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <div class="skill-cat-header">
+                        <span class="skill-icon">🧩</span>
+                        <h3>CS Concepts</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-accent">OOP</span>
+                        <span class="skill-tag tag-accent">DSA</span>
+                        <span class="skill-tag tag-accent">Algorithm Optimization</span>
+                        <span class="skill-tag tag-accent">Agile</span>
+                        <span class="skill-tag tag-accent">SDLC</span>
+                        <span class="skill-tag tag-accent">MVC</span>
+                        <span class="skill-tag tag-accent">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My journey</span>
+                <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="tc-header">
+                            <div class="tc-title-group">
+                                <h3 class="tc-role">Python Full Stack Developer Intern</h3>
+                                <span class="tc-company">QSpiders</span>
+                            </div>
+                            <span class="tc-period">Aug 2025 – Feb 2026</span>
+                        </div>
+                        <ul class="tc-bullets">
+                            <li>Designed, developed, and deployed scalable full-stack web applications using Python
+                                (Django), MySQL, HTML, CSS, Bootstrap, and JavaScript, following MVC architecture and
+                                clean coding standards.</li>
+                            <li>Developed and integrated RESTful APIs, implemented JWT-based authentication, and managed
+                                complete CRUD operations to ensure secure and efficient application workflows.</li>
+                            <li>Optimized backend performance by refining database queries and resolving bugs through
+                                rigorous testing and debugging.</li>
+                            <li>Worked in Agile development teams, used Git/GitHub for version control, and deployed
+                                responsive applications on cloud platforms such as Railway.</li>
+                        </ul>
+                        <div class="tc-tags">
+                            <span>Django</span><span>MySQL</span><span>REST
+                                API</span><span>JWT</span><span>Agile</span><span>Railway</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="tc-header">
+                            <div class="tc-title-group">
+                                <h3 class="tc-role">Web Development Intern</h3>
+                                <span class="tc-company">Tech Octanet Services Pvt. Ltd.</span>
+                            </div>
+                            <span class="tc-period">Jul 2024 – Sep 2024</span>
+                        </div>
+                        <ul class="tc-bullets">
+                            <li>Completed a 2-month internship working on real-time web development projects.</li>
+                            <li>Designed and developed responsive web pages using modern web technologies.</li>
+                            <li>Assisted in front-end development and improved UI/UX implementation.</li>
+                            <li>Supported backend integration and handled basic database operations.</li>
+                            <li>Debugged and resolved technical issues to improve website performance.</li>
+                            <li>Collaborated with team members to implement new features and enhancements, following
+                                industry best practices for coding standards and documentation.</li>
+                        </ul>
+                        <div class="tc-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span><span>Backend
+                                Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ PROJECTS ═══════════════ -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I've built</span>
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon">🛒</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Nishanth03042002/Digital-Commerce-Platform" target="_blank"
+                                rel="noopener" class="proj-link" aria-label="View project">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-date">Dec 2025</span>
+                    <h3 class="project-title">Digital Commerce Platform</h3>
+                    <p class="project-desc">Constructed a full-stack e-commerce platform using Django and MySQL,
+                        implementing product browsing, user authentication, shopping cart, order management, and secure
+                        payment gateway integration.</p>
+                    <p class="project-desc">Built a comprehensive admin dashboard to manage products, users, and orders
+                        for a seamless end-to-end shopping experience.</p>
+                    <div class="project-tech">
+                        <span>Django</span><span>MySQL</span><span>Bootstrap</span><span>JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon">👁️</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Nishanth03042002/Intelligent-Attendance-Tracking-System"
+                                target="_blank" rel="noopener" class="proj-link" aria-label="View project">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-date">Jun 2025</span>
+                    <h3 class="project-title">Intelligent Attendance Tracking System</h3>
+                    <p class="project-desc">Configured a face recognition–based attendance system using Python and
+                        OpenCV, enabling face registration, model training, and automatic attendance marking via webcam.
+                    </p>
+                    <p class="project-desc">Implemented CSV-based attendance storage and a GUI for image capture,
+                        training, attendance recording, and report viewing with real-time processing.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>OpenCV</span><span>Face Recognition</span><span>CSV</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon">☕</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Nishanth03042002/Cafeteria-Operations-Solution" target="_blank"
+                                rel="noopener" class="proj-link" aria-label="View project">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-date">Nov 2024</span>
+                    <h3 class="project-title">Cafeteria Operations Solution</h3>
+                    <p class="project-desc">Architected a full-stack cafeteria system with user authentication, online
+                        ordering, secure password reset, and a clean, responsive frontend.</p>
+                    <p class="project-desc">Executed an admin panel for managing categories, users, and orders with
+                        accurate timestamp handling and email notifications.</p>
+                    <div class="project-tech">
+                        <span>Django</span><span>MySQL</span><span>HTML/CSS</span><span>Email</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ EDUCATION ═══════════════ -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My background</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card glass-card">
+                    <div class="edu-icon">🎓</div>
+                    <div class="edu-info">
+                        <span class="edu-degree">Master of Computer Application</span>
+                        <span class="edu-school">Acharya Institute of Management &amp; Sciences</span>
+                        <span class="edu-period">Nov 2023 – Nov 2025</span>
+                        <div class="edu-score">
+                            <span class="score-label">CGPA</span>
+                            <span class="score-value">7.63 / 10</span>
+                        </div>
+                        <p class="edu-desc">Completed Master of Computer Application with a strong foundation in
+                            software development, data structures, database management systems, web technologies, and
+                            machine learning. Gained hands-on experience through academic projects using Python, Django,
+                            MySQL, and full-stack development, enhancing problem-solving, analytical, and technical
+                            skills.</p>
+                    </div>
+                </div>
+                <div class="edu-card glass-card">
+                    <div class="edu-icon">🎓</div>
+                    <div class="edu-info">
+                        <span class="edu-degree">Bachelor of Science</span>
+                        <span class="edu-school">Government First Grade College</span>
+                        <span class="edu-period">Sep 2020 – Sep 2023</span>
+                        <div class="edu-score">
+                            <span class="score-label">Percentage</span>
+                            <span class="score-value">71.7%</span>
+                        </div>
+                        <p class="edu-desc">Completed Bachelor of Science with a strong foundation in core scientific
+                            and analytical subjects. Developed problem-solving abilities, logical reasoning skills, and
+                            a basic understanding of programming and computational concepts, which built the groundwork
+                            for advanced studies in computer applications.</p>
+                    </div>
+                </div>
+                <div class="edu-card glass-card">
+                    <div class="edu-icon">📚</div>
+                    <div class="edu-info">
+                        <span class="edu-degree">Pre-University (PUC)</span>
+                        <span class="edu-school">PRNAB PU College</span>
+                        <span class="edu-period">Jun 2018 – Apr 2020</span>
+                        <div class="edu-score">
+                            <span class="score-label">Percentage</span>
+                            <span class="score-value">83.5%</span>
+                        </div>
+                        <p class="edu-desc">Completed Pre-University education in PCMCS (Physics, Chemistry,
+                            Mathematics, Computer Science), building a strong foundation in analytical thinking, logical
+                            reasoning, and computational concepts. Developed problem-solving skills and technical
+                            aptitude that supported further studies in science and computer applications.</p>
+                    </div>
+                </div>
+                <div class="edu-card glass-card">
+                    <div class="edu-icon">🏫</div>
+                    <div class="edu-info">
+                        <span class="edu-degree">SSLC</span>
+                        <span class="edu-school">Jnanavahini English Medium School</span>
+                        <span class="edu-period">Jun 2017 – Apr 2018</span>
+                        <div class="edu-score">
+                            <span class="score-label">Percentage</span>
+                            <span class="score-value">83.05%</span>
+                        </div>
+                        <p class="edu-desc">Completed SSLC with a strong academic foundation in core subjects,
+                            developing discipline, communication skills, and analytical thinking. Built fundamental
+                            knowledge in mathematics and science, which laid the groundwork for higher secondary and
+                            technical education.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certifications &amp; <span class="accent">Badges</span></h2>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">🐍</div>
+                    <div class="cert-info">
+                        <span class="cert-title">Programming Fundamentals using Python</span>
+                        <span class="cert-org">Infosys Springboard</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1FWmVoTDMJJSONjpL8X36sAOF3Skwo3de/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Certificate</a>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">✅</div>
+                    <div class="cert-info">
+                        <span class="cert-title">Python Coding Task Completion</span>
+                        <span class="cert-org">Deloitte</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/140LWZOmjxE6SmOA_eg94bj3Y3EaA-sc4/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Certificate</a>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">💎</div>
+                    <div class="cert-info">
+                        <span class="cert-title">Diamond Badge — 1000+ Coding Problems Solved</span>
+                        <span class="cert-org">CodeChef</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/132B0mI40RX-dfL5EsP7n6bBsT3I_D6m6/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Badge</a>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">🌐</div>
+                    <div class="cert-info">
+                        <span class="cert-title">Full Stack Development Training</span>
+                        <span class="cert-org">Octanet — Python, Django, MySQL</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1u9KGb6e-Zuko6bn6E2g_qckzDUOiyAOA/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Certificate</a>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">☁️</div>
+                    <div class="cert-info">
+                        <span class="cert-title">AI Workshop – Azure AI Fundamentals</span>
+                        <span class="cert-org">Azure Developer Community</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1WplEg7t0F5WoTS1SzUT-bZLImKFHRB-Q/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Certificate</a>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">⚡</div>
+                    <div class="cert-info">
+                        <span class="cert-title">Learn JavaScript Certification</span>
+                        <span class="cert-org">CodeChef</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1bw6Zly8RLAVsUlywaqWjw7yZLiqdDVyy/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Certificate</a>
+                </div>
+                <div class="cert-card glass-card">
+                    <div class="cert-icon">🤖</div>
+                    <div class="cert-info">
+                        <span class="cert-title">Career Essentials in Generative AI</span>
+                        <span class="cert-org">LinkedIn Learning × Microsoft</span>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1BycfLyw43dtul6Wlk2b9EuM01JIiGH5h/view?usp=drive_link"
+                        target="_blank" rel="noopener" class="cert-badge">Certificate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Let's connect</span>
+                <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info glass-card">
+                    <h3>Contact Information</h3>
+                    <p class="contact-subtitle">Feel free to reach out for collaborations, opportunities, or just a
+                        friendly chat!</p>
+                    <div class="contact-items">
+                        <a href="mailto:nishanthragod1@gmail.com" class="contact-item">
+                            <div class="ci-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                            </div>
+                            <span>nishanthragod1@gmail.com</span>
+                        </a>
+                        <a href="tel:9141182032" class="contact-item">
+                            <div class="ci-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                                </svg>
+                            </div>
+                            <span>+91 9141182032</span>
+                        </a>
+                        <a href="https://github.com/Nishanth03042002" target="_blank" rel="noopener"
+                            class="contact-item">
+                            <div class="ci-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                                </svg>
+                            </div>
+                            <span>github.com/nishanthhs</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/nishanth-h-s-a57704277/" target="_blank" rel="noopener"
+                            class="contact-item">
+                            <div class="ci-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </div>
+                            <span>linkedin.com/in/nishanthhs</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form glass-card" id="contactForm">
+                    <h3>Send a Message</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nameInput">Name</label>
+                            <input type="text" id="nameInput" name="name" placeholder="Your Name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="emailInput">Email</label>
+                            <input type="email" id="emailInput" name="email" placeholder="your@email.com" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subjectInput">Subject</label>
+                        <input type="text" id="subjectInput" name="subject" placeholder="What's this about?" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="messageInput">Message</label>
+                        <textarea id="messageInput" name="message" rows="5" placeholder="Your message..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="sendBtn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-name">Nishanth H S</p>
+                <nav class="footer-nav">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="#certifications">Certifications</a>
+                </nav>
+
+
+                <div class="footer-socials">
+                    <a href="https://github.com/Nishanth03042002" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                            <path
+                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nishanth-h-s-a57704277/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:nishanthragod1@gmail.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                            <path
+                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </a>
+                </div>
+                <p class="footer-copy">Made with &#128156; by Nishanth H S.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
