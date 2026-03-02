@@ -1432,7 +1432,7 @@ svg {
   .badge-django,
   .badge-mysql,
   .badge-python {
-    display: none;
+    display: none !important;
   }
 
   .projects-grid {
